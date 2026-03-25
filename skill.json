@@ -1,0 +1,25 @@
+{
+  "name": "微信宝典",
+  "slug": "wechat-baodian",
+  "version": "2.0.0",
+  "description": "macOS 微信自动化发送 - 支持个人联系人和群聊消息发送",
+  "author": "WorkBuddy User",
+  "tags": ["wechat", "macos", "automation", "messaging", "productivity"],
+  "category": "productivity",
+  "license": "MIT",
+  "homepage": "",
+  "repository": "",
+  "entry": "SKILL.md",
+  "scripts": [
+    "scripts/wechat_sender_simple.py",
+    "scripts/send_to_group_pure_visual_only.py",
+    "scripts/create_template.py"
+  ],
+  "requirements": [
+    "pyautogui",
+    "pyperclip",
+    "opencv-python"
+  ],
+  "platform": ["macos"],
+  "minWorkbuddyVersion": "1.0.0"
+}
